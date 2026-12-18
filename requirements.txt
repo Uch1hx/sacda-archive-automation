@@ -1,0 +1,7 @@
+Pillow
+PyMuPDF
+PyPDF2
+pandas
+pydub
+PyQt5
+pdf2image
